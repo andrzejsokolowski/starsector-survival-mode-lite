@@ -1,3 +1,6 @@
+Version 1.2.2 (2026-12-10)
+- Now lists Starsector 0.98.5a-RC10 as its game version.
+
 Version 1.2.1 (2026-11-19)
 - Fixed a crash when opening this mod's LunaLib settings, caused by the % signs in the setting descriptions. They now say "percent".
 - The retirement cycle and base delay cost settings now say that they only matter in a new game: the retirement date is picked when the sector is made. Turning retirement off still works at once.

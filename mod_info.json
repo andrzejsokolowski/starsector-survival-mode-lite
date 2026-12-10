@@ -3,10 +3,10 @@
   "name": "Survival Mode - Lite",
   "author": "Oddisz",
   "utility": "true",
-  "version": "1.2.1",
+  "version": "1.2.2",
   "modThreadId": "36456",
   "description": "In between vanilla and survival mode - fully customizable! Every survival number (prices, loot, fuel, salaries, colony costs and more) starts halfway between vanilla and survival. With LunaLib each one can be changed. Only campaigns started in Survival mode change.",
-  "gameVersion": "0.98.5a-RC4",
+  "gameVersion": "0.98.5a-RC10",
   "jars": ["jars/SurvivalModeLite.jar"],
   "modPlugin": "survivalmodelite.SurvivalModeLitePlugin",
   "updateCheckURL": "https://raw.githubusercontent.com/andrzejsokolowski/starsector-survival-mode-lite/main/survival_mode_lite.version"
